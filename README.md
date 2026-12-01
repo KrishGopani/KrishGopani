@@ -132,15 +132,16 @@ CGPA: **9.35 / 10**
 
 ## GitHub Activity
 
-<div align="center">
+The profile cards below are generated and stored directly in this repository by GitHub Actions, rather than loaded from a third-party image server.
 
-<img src="https://github-readme-stats.vercel.app/api?username=KrishGopani&show_icons=true&hide_border=true&rank_icon=github" alt="Krish's GitHub statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishGopani&layout=compact&hide_border=true" alt="Most used programming languages" />
-
-<img src="https://streak-stats.demolab.com?user=KrishGopani&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards.dark.svg" />
+  <img
+    alt="GitHub profile statistics, language breakdown, contributions, and activity"
+    src="./assets/cards.light.svg"
+    width="100%"
+  />
+</picture>
 
 ---
 
